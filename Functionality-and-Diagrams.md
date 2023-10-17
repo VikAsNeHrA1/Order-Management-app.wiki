@@ -1,4 +1,3 @@
-# Functionality and Diagrams
 ## Problem Statement:
 * Manual Order Processing: In the past, store owners would send simple text messages to suppliers via WhatsApp or iMessages.
 * Tracking Challenges: Managing and tracking orders received through various communications systems proved challenging for warehouse operators.
