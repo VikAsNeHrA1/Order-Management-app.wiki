@@ -37,6 +37,11 @@
 * Automation lessens the physical labor and mistakes involved in conventional order processing.
 * A consolidated platform for tracking orders is advantageous to warehouse owners.
 
+## Visual Representation (Flow Chart):
+
+![Untitled Workspace (1)](https://github.com/VikAsNeHrA1/Order-Management-app/assets/91703285/20cfbab3-02b2-4e68-8145-0f75cdd21d8d)
+
+
 ## Conclusion:
 **Modernized Order Management:**
 
