@@ -1,6 +1,7 @@
 # Welcome to the Order-Management app wiki!
 ## Team Name
-Warehouse Wizards
+Team Clumsy
+
 
 ## Links to our pages
 * [Home Page](https://github.com/VikAsNeHrA1/Order-Management-app)
